@@ -1,0 +1,10 @@
+node_modules
+dist
+.git
+.gitignore
+.env
+.env.*
+*.md
+.gitlab-ci.yml
+.dockerignore
+Dockerfile

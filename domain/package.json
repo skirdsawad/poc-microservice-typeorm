@@ -1,0 +1,34 @@
+{
+  "name": "@poc/domain",
+  "version": "1.0.0",
+  "description": "Shared domain entities for microservices",
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "files": [
+    "dist"
+  ],
+  "scripts": {
+    "build": "tsc -p tsconfig.build.json",
+    "prepublishOnly": "npm run build"
+  },
+  "peerDependencies": {
+    "typeorm": "^0.3.0"
+  },
+  "devDependencies": {
+    "typeorm": "^0.3.20",
+    "typescript": "^5.3.0"
+  },
+  "keywords": [
+    "typeorm",
+    "entities",
+    "domain"
+  ],
+  "license": "UNLICENSED",
+  "publishConfig": {
+    "@poc:registry": "https://gitlab.com/api/v4/projects/${CI_PROJECT_ID}/packages/npm/"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://gitlab.com/your-group/domain.git"
+  }
+}

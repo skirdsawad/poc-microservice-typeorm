@@ -1,0 +1,6 @@
+# GitLab Package Registry configuration
+# Replace YOUR_GITLAB_DOMAIN with your GitLab instance (e.g., gitlab.com)
+# Replace PROJECT_ID with the domain package's GitLab project ID
+
+@poc:registry=https://YOUR_GITLAB_DOMAIN/api/v4/projects/PROJECT_ID/packages/npm/
+//YOUR_GITLAB_DOMAIN/api/v4/projects/PROJECT_ID/packages/npm/:_authToken=${NPM_TOKEN}
